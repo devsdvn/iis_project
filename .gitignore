@@ -1,0 +1,11 @@
+# Security
+.env
+
+# Python Virtual Environment
+venv/
+__pycache__/
+
+# Local Databases & Caches
+iis_memory.db
+iss.log
+*.csv

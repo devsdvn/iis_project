@@ -1,0 +1,339 @@
+2026-05-08 16:54:24,827  [INFO]  IIS — ═══ RUN STOCK: TCS.NS ═══
+2026-05-08 16:54:24,827  [INFO]  IIS — [P0] Initialising database...
+2026-05-08 16:54:24,872  [INFO]  database — Database initialised at iis_memory.db
+2026-05-08 16:54:24,878  [INFO]  IIS — [P0] Database ready.
+2026-05-08 16:54:28,124  [INFO]  IIS — [MAIN] Running P3 for market=IN...
+2026-05-08 16:54:28,124  [INFO]  pipeline3 — [P3] Starting sector rotation pipeline — market=IN
+2026-05-08 16:54:28,132  [INFO]  pipeline3 — [P3.1] HMM cycle fit — market=IN
+2026-05-08 16:54:28,502  [WARNING]  data_fetchers — RBI DBIE fetch failed for FBIL_OVERNIGHT_MIBOR: HTTPSConnectionPool(host='api.rbi.org.in', port=443): Max retries exceeded with url: /api/v1/SeriesData?seriesId=FBIL_OVERNIGHT_MIBOR (Caused by NameResolutionError("HTTPSConnection(host='api.rbi.org.in', port=443): Failed to resolve 'api.rbi.org.in' ([Errno 11001] getaddrinfo failed)")). Using hardcoded fallback.
+2026-05-08 16:54:31,395  [INFO]  pipeline3 — [P3.2] Trend momentum scan — market=IN
+2026-05-08 16:54:34,966  [WARNING]  pipeline3 — pytrends failed for sector IT: The request failed: Google returned a response with code 429
+2026-05-08 16:54:38,726  [WARNING]  pipeline3 — pytrends failed for sector Banking: The request failed: Google returned a response with code 429
+2026-05-08 16:54:42,848  [WARNING]  pipeline3 — pytrends failed for sector Auto: The request failed: Google returned a response with code 429
+2026-05-08 16:54:46,598  [WARNING]  pipeline3 — pytrends failed for sector Pharma: The request failed: Google returned a response with code 429
+2026-05-08 16:54:50,193  [WARNING]  pipeline3 — pytrends failed for sector FMCG: The request failed: Google returned a response with code 429
+2026-05-08 16:54:54,013  [WARNING]  pipeline3 — pytrends failed for sector Metals: The request failed: Google returned a response with code 429
+2026-05-08 16:54:57,598  [WARNING]  pipeline3 — pytrends failed for sector Realty: The request failed: Google returned a response with code 429
+2026-05-08 16:55:01,285  [WARNING]  pipeline3 — pytrends failed for sector Energy: The request failed: Google returned a response with code 429
+2026-05-08 16:55:04,972  [WARNING]  pipeline3 — pytrends failed for sector Infrastructure: The request failed: Google returned a response with code 429
+2026-05-08 16:55:08,710  [WARNING]  pipeline3 — pytrends failed for sector PSU Banks: The request failed: Google returned a response with code 429
+2026-05-08 16:55:12,343  [WARNING]  pipeline3 — pytrends failed for sector Consumption: The request failed: Google returned a response with code 429
+2026-05-08 16:55:20,331  [INFO]  data_fetchers — PE for ^CNXIT from constituents: 17.8
+2026-05-08 16:55:26,163  [INFO]  data_fetchers — PE for ^NSEBANK from constituents: 15.7
+2026-05-08 16:55:31,710  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TATAMOTORS.NS"}}}
+2026-05-08 16:55:33,026  [INFO]  data_fetchers — PE for ^CNXAUTO from constituents: 28.0
+2026-05-08 16:55:35,540  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TATAMOTORS.NS"}}}
+2026-05-08 16:55:41,420  [INFO]  data_fetchers — PE for ^CNXPHARMA from constituents: 45.1
+2026-05-08 16:55:47,890  [INFO]  data_fetchers — PE for ^CNXFMCG from constituents: 48.1
+2026-05-08 16:55:53,914  [INFO]  data_fetchers — PE for ^CNXMETAL from constituents: 23.7
+2026-05-08 16:55:57,396  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: NIFTYREITY.NS"}}}
+2026-05-08 16:56:00,364  [INFO]  data_fetchers — PE for ^CNXREALTY from constituents: 41.0
+2026-05-08 16:56:01,801  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: NIFTYREITY.NS"}}}
+2026-05-08 16:56:04,873  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ENERGIETF.NS"}}}
+2026-05-08 16:56:08,363  [INFO]  data_fetchers — PE for ^CNXENERGY from constituents: 20.0
+2026-05-08 16:56:09,683  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ENERGIETF.NS"}}}
+2026-05-08 16:56:15,424  [INFO]  data_fetchers — PE for ^CNXINFRA from constituents: 41.3
+2026-05-08 16:56:21,567  [INFO]  data_fetchers — PE for ^CNXPSUBANK from constituents: 9.5
+2026-05-08 16:56:27,708  [INFO]  data_fetchers — PE for ^CNXCONSUM from constituents: 54.8
+2026-05-08 16:56:30,274  [INFO]  google_genai.models — AFC is enabled with max remote calls: 10.
+2026-05-08 16:56:43,275  [INFO]  httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-05-08 16:56:43,440  [INFO]  pipeline3 — [P3] Complete — 11 sector signals for IN.
+2026-05-08 16:56:43,440  [INFO]  IIS — [MAIN] Running P1 for TCS.NS...
+2026-05-08 16:56:43,440  [INFO]  pipeline1 — [P1] Starting — TCS.NS (IN), run_id=RUN-20260508-112643-F9853C0B
+2026-05-08 16:56:43,449  [INFO]  pipeline1 — [P1.2] Data ingestion — TCS.NS
+2026-05-08 16:56:47,832  [INFO]  pipeline1 — [P1.3] Macro regime overlay — TCS.NS
+2026-05-08 16:56:47,845  [INFO]  pipeline1 — [P1.4] Cost of capital — TCS.NS
+2026-05-08 16:56:48,921  [INFO]  pipeline1 — [P1.5] Quality metrics — TCS.NS
+2026-05-08 16:56:48,923  [INFO]  pipeline1 — [P1.6] Valuation — TCS.NS
+2026-05-08 16:56:48,939  [INFO]  pipeline1 — [P1.7] Sentiment analysis — TCS.NS
+2026-05-08 16:56:51,400  [INFO]  google_genai.models — AFC is enabled with max remote calls: 10.
+2026-05-08 16:57:10,456  [INFO]  httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-05-08 16:57:10,456  [INFO]  pipeline1 — [P1.8] Technical analysis — TCS.NS
+2026-05-08 16:57:10,497  [INFO]  pipeline1 — [P1.9] Decision gate — TCS.NS
+2026-05-08 16:57:10,511  [INFO]  pipeline1 — [P1.10] AI investment thesis — TCS.NS
+2026-05-08 16:57:10,513  [INFO]  google_genai.models — AFC is enabled with max remote calls: 10.
+2026-05-08 16:57:21,264  [INFO]  httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-05-08 16:57:21,282  [INFO]  pipeline1 — [P1] Complete — TCS.NS | Signal: REJECT
+2026-05-08 16:59:51,512  [INFO]  IIS — ═══ RUN STOCK: RELIANCE.NS ═══
+2026-05-08 16:59:51,514  [INFO]  IIS — [P0] Initialising database...
+2026-05-08 16:59:51,551  [INFO]  database — Database initialised at iis_memory.db
+2026-05-08 16:59:51,559  [INFO]  IIS — [P0] Database ready.
+2026-05-08 16:59:55,175  [INFO]  IIS — [MAIN] Running P3 for market=IN...
+2026-05-08 16:59:55,175  [INFO]  pipeline3 — [P3] Starting sector rotation pipeline — market=IN
+2026-05-08 16:59:55,183  [INFO]  pipeline3 — [P3.1] HMM cycle fit — market=IN
+2026-05-08 16:59:55,578  [WARNING]  data_fetchers — RBI DBIE fetch failed for FBIL_OVERNIGHT_MIBOR: HTTPSConnectionPool(host='api.rbi.org.in', port=443): Max retries exceeded with url: /api/v1/SeriesData?seriesId=FBIL_OVERNIGHT_MIBOR (Caused by NameResolutionError("HTTPSConnection(host='api.rbi.org.in', port=443): Failed to resolve 'api.rbi.org.in' ([Errno 11001] getaddrinfo failed)")). Using hardcoded fallback.
+2026-05-08 16:59:59,408  [INFO]  pipeline3 — [P3.2] Trend momentum scan — market=IN
+2026-05-08 17:00:31,754  [INFO]  data_fetchers — PE for ^CNXIT from constituents: 17.8
+2026-05-08 17:00:36,025  [INFO]  data_fetchers — PE for ^NSEBANK from constituents: 15.7
+2026-05-08 17:00:39,406  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TATAMOTORS.NS"}}}
+2026-05-08 17:00:40,947  [INFO]  data_fetchers — PE for ^CNXAUTO from constituents: 28.0
+2026-05-08 17:00:42,486  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TATAMOTORS.NS"}}}
+2026-05-08 17:00:45,987  [INFO]  data_fetchers — PE for ^CNXPHARMA from constituents: 45.1
+2026-05-08 17:00:50,682  [INFO]  data_fetchers — PE for ^CNXFMCG from constituents: 48.1
+2026-05-08 17:00:55,081  [INFO]  data_fetchers — PE for ^CNXMETAL from constituents: 23.7
+2026-05-08 17:00:57,644  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: NIFTYREITY.NS"}}}
+2026-05-08 17:01:00,202  [INFO]  data_fetchers — PE for ^CNXREALTY from constituents: 41.0
+2026-05-08 17:01:00,817  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: NIFTYREITY.NS"}}}
+2026-05-08 17:01:03,368  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ENERGIETF.NS"}}}
+2026-05-08 17:01:06,032  [INFO]  data_fetchers — PE for ^CNXENERGY from constituents: 20.0
+2026-05-08 17:01:06,749  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ENERGIETF.NS"}}}
+2026-05-08 17:01:11,469  [INFO]  data_fetchers — PE for ^CNXINFRA from constituents: 41.3
+2026-05-08 17:01:15,982  [INFO]  data_fetchers — PE for ^CNXPSUBANK from constituents: 9.5
+2026-05-08 17:01:20,300  [INFO]  data_fetchers — PE for ^CNXCONSUM from constituents: 54.8
+2026-05-08 17:01:22,123  [INFO]  google_genai.models — AFC is enabled with max remote calls: 10.
+2026-05-08 17:01:44,635  [INFO]  httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-05-08 17:01:44,827  [INFO]  pipeline3 — [P3] Complete — 11 sector signals for IN.
+2026-05-08 17:01:44,827  [INFO]  IIS — [MAIN] Running P1 for RELIANCE.NS...
+2026-05-08 17:01:44,827  [INFO]  pipeline1 — [P1] Starting — RELIANCE.NS (IN), run_id=RUN-20260508-113144-85817B3B
+2026-05-08 17:01:44,839  [INFO]  pipeline1 — [P1.2] Data ingestion — RELIANCE.NS
+2026-05-08 17:01:47,756  [INFO]  pipeline1 — [P1.3] Macro regime overlay — RELIANCE.NS
+2026-05-08 17:01:47,764  [INFO]  pipeline1 — [P1.4] Cost of capital — RELIANCE.NS
+2026-05-08 17:01:48,528  [INFO]  pipeline1 — [P1.5] Quality metrics — RELIANCE.NS
+2026-05-08 17:01:48,536  [INFO]  pipeline1 — [P1.6] Valuation — RELIANCE.NS
+2026-05-08 17:01:48,553  [INFO]  pipeline1 — [P1.7] Sentiment analysis — RELIANCE.NS
+2026-05-08 17:01:51,317  [INFO]  google_genai.models — AFC is enabled with max remote calls: 10.
+2026-05-08 17:02:06,243  [INFO]  httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-05-08 17:02:06,243  [WARNING]  models — AI JSON call failed (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), retrying with stricter prompt.
+2026-05-08 17:02:06,243  [INFO]  google_genai.models — AFC is enabled with max remote calls: 10.
+2026-05-08 17:02:24,879  [INFO]  httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-05-08 17:02:24,883  [INFO]  pipeline1 — [P1.8] Technical analysis — RELIANCE.NS
+2026-05-08 17:02:24,928  [INFO]  pipeline1 — [P1.9] Decision gate — RELIANCE.NS
+2026-05-08 17:02:24,938  [INFO]  pipeline1 — [P1.10] AI investment thesis — RELIANCE.NS
+2026-05-08 17:02:24,938  [INFO]  google_genai.models — AFC is enabled with max remote calls: 10.
+2026-05-08 17:02:49,357  [INFO]  httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-05-08 17:02:49,374  [INFO]  pipeline1 — [P1] Complete — RELIANCE.NS | Signal: REJECT
+2026-05-08 17:03:39,316  [INFO]  IIS — ═══ RUN STOCK: NIFTYBEES.NS ═══
+2026-05-08 17:03:39,316  [INFO]  IIS — [P0] Initialising database...
+2026-05-08 17:03:39,326  [INFO]  database — Database initialised at iis_memory.db
+2026-05-08 17:03:39,328  [INFO]  IIS — [P0] Database ready.
+2026-05-08 17:03:39,386  [INFO]  IIS — [MAIN] Running P3 for market=IN...
+2026-05-08 17:03:39,390  [INFO]  pipeline3 — [P3] Starting sector rotation pipeline — market=IN
+2026-05-08 17:03:39,394  [INFO]  pipeline3 — [P3.1] HMM cycle fit — market=IN
+2026-05-08 17:03:39,939  [WARNING]  data_fetchers — RBI DBIE fetch failed for FBIL_OVERNIGHT_MIBOR: HTTPSConnectionPool(host='api.rbi.org.in', port=443): Max retries exceeded with url: /api/v1/SeriesData?seriesId=FBIL_OVERNIGHT_MIBOR (Caused by NameResolutionError("HTTPSConnection(host='api.rbi.org.in', port=443): Failed to resolve 'api.rbi.org.in' ([Errno 11001] getaddrinfo failed)")). Using hardcoded fallback.
+2026-05-08 17:03:41,416  [INFO]  pipeline3 — [P3] Sector signals fresh — skipping pytrends.
+2026-05-08 17:03:44,953  [INFO]  data_fetchers — PE for ^CNXIT from constituents: 17.8
+2026-05-08 17:03:49,156  [INFO]  data_fetchers — PE for ^NSEBANK from constituents: 15.7
+2026-05-08 17:03:52,948  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TATAMOTORS.NS"}}}
+2026-05-08 17:03:53,979  [INFO]  data_fetchers — PE for ^CNXAUTO from constituents: 28.0
+2026-05-08 17:03:55,503  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TATAMOTORS.NS"}}}
+2026-05-08 17:03:59,192  [INFO]  data_fetchers — PE for ^CNXPHARMA from constituents: 45.1
+2026-05-08 17:04:04,104  [INFO]  data_fetchers — PE for ^CNXFMCG from constituents: 48.1
+2026-05-08 17:04:09,223  [INFO]  data_fetchers — PE for ^CNXMETAL from constituents: 23.7
+2026-05-08 17:04:12,107  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: NIFTYREITY.NS"}}}
+2026-05-08 17:04:14,959  [INFO]  data_fetchers — PE for ^CNXREALTY from constituents: 41.0
+2026-05-08 17:04:15,675  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: NIFTYREITY.NS"}}}
+2026-05-08 17:04:18,337  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ENERGIETF.NS"}}}
+2026-05-08 17:04:21,516  [INFO]  data_fetchers — PE for ^CNXENERGY from constituents: 20.0
+2026-05-08 17:04:22,470  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ENERGIETF.NS"}}}
+2026-05-08 17:04:26,428  [INFO]  data_fetchers — PE for ^CNXINFRA from constituents: 41.3
+2026-05-08 17:04:30,833  [INFO]  data_fetchers — PE for ^CNXPSUBANK from constituents: 9.5
+2026-05-08 17:04:35,035  [INFO]  data_fetchers — PE for ^CNXCONSUM from constituents: 54.8
+2026-05-08 17:04:36,892  [INFO]  google_genai.models — AFC is enabled with max remote calls: 10.
+2026-05-08 17:04:37,592  [INFO]  httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-05-08 17:04:37,593  [ERROR]  pipeline3 — AI briefing call failed: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-05-08 17:04:37,767  [INFO]  pipeline3 — [P3] Complete — 11 sector signals for IN.
+2026-05-08 17:04:37,772  [INFO]  IIS — [MAIN] Running P1 for NIFTYBEES.NS...
+2026-05-08 17:04:37,772  [INFO]  pipeline1 — [P1] Starting — NIFTYBEES.NS (IN), run_id=RUN-20260508-113437-92B352EC
+2026-05-08 17:04:37,783  [INFO]  pipeline1 — [P1.2] Data ingestion — NIFTYBEES.NS
+2026-05-08 17:04:40,571  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"No fundamentals data found for symbol: NIFTYBEES.NS"}}}
+2026-05-08 17:04:40,571  [INFO]  pipeline1 — [P1.2] Analyst growth estimate unavailable for NIFTYBEES.NS; rev_cagr will be used in DCF.
+2026-05-08 17:04:41,230  [INFO]  pipeline1 — [P1.3] Macro regime overlay — NIFTYBEES.NS
+2026-05-08 17:04:41,238  [INFO]  pipeline1 — [P1.4] Cost of capital — NIFTYBEES.NS
+2026-05-08 17:04:43,111  [INFO]  pipeline1 — [P1.5] Quality metrics — NIFTYBEES.NS
+2026-05-08 17:04:43,199  [INFO]  pipeline1 — [P1.6] Valuation — NIFTYBEES.NS
+2026-05-08 17:04:43,250  [INFO]  pipeline1 — [P1.7] Sentiment analysis — NIFTYBEES.NS
+2026-05-08 17:04:45,363  [INFO]  google_genai.models — AFC is enabled with max remote calls: 10.
+2026-05-08 17:05:07,286  [INFO]  httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-05-08 17:05:07,291  [WARNING]  models — AI JSON call failed (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), retrying with stricter prompt.
+2026-05-08 17:05:07,291  [INFO]  google_genai.models — AFC is enabled with max remote calls: 10.
+2026-05-08 17:05:10,971  [INFO]  httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-05-08 17:05:10,975  [ERROR]  models — AI JSON call failed twice. Using defaults. Error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-05-08 17:05:10,975  [INFO]  pipeline1 — [P1.8] Technical analysis — NIFTYBEES.NS
+2026-05-08 17:05:11,022  [INFO]  pipeline1 — [P1.9] Decision gate — NIFTYBEES.NS
+2026-05-08 17:05:11,034  [INFO]  pipeline1 — [P1.10] AI investment thesis — NIFTYBEES.NS
+2026-05-08 17:05:11,036  [INFO]  google_genai.models — AFC is enabled with max remote calls: 10.
+2026-05-08 17:05:11,485  [INFO]  httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-05-08 17:05:11,485  [ERROR]  pipeline1 — AI thesis call failed: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-05-08 17:05:11,510  [INFO]  pipeline1 — [P1] Complete — NIFTYBEES.NS | Signal: REJECT
+2026-05-08 17:07:27,527  [INFO]  IIS — ═══ RUN STOCK: ITC.NS ═══
+2026-05-08 17:07:27,527  [INFO]  IIS — [P0] Initialising database...
+2026-05-08 17:07:27,540  [INFO]  database — Database initialised at iis_memory.db
+2026-05-08 17:07:27,544  [INFO]  IIS — [P0] Database ready.
+2026-05-08 17:07:27,603  [INFO]  IIS — [MAIN] Running P3 for market=IN...
+2026-05-08 17:07:27,603  [INFO]  pipeline3 — [P3] Starting sector rotation pipeline — market=IN
+2026-05-08 17:07:27,635  [INFO]  pipeline3 — [P3.1] HMM cycle fit — market=IN
+2026-05-08 17:07:28,134  [WARNING]  data_fetchers — RBI DBIE fetch failed for FBIL_OVERNIGHT_MIBOR: HTTPSConnectionPool(host='api.rbi.org.in', port=443): Max retries exceeded with url: /api/v1/SeriesData?seriesId=FBIL_OVERNIGHT_MIBOR (Caused by NameResolutionError("HTTPSConnection(host='api.rbi.org.in', port=443): Failed to resolve 'api.rbi.org.in' ([Errno 11001] getaddrinfo failed)")). Using hardcoded fallback.
+2026-05-08 17:07:29,528  [INFO]  pipeline3 — [P3] Sector signals fresh — skipping pytrends.
+2026-05-08 17:07:36,483  [INFO]  data_fetchers — PE for ^CNXIT from constituents: 17.8
+2026-05-08 17:07:43,416  [INFO]  data_fetchers — PE for ^NSEBANK from constituents: 15.7
+2026-05-08 17:07:49,179  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TATAMOTORS.NS"}}}
+2026-05-08 17:07:51,229  [INFO]  data_fetchers — PE for ^CNXAUTO from constituents: 28.0
+2026-05-08 17:07:53,378  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TATAMOTORS.NS"}}}
+2026-05-08 17:07:59,217  [INFO]  data_fetchers — PE for ^CNXPHARMA from constituents: 45.1
+2026-05-08 17:08:26,657  [INFO]  data_fetchers — PE for ^CNXFMCG from constituents: 48.1
+2026-05-08 17:08:34,745  [INFO]  data_fetchers — PE for ^CNXMETAL from constituents: 23.7
+2026-05-08 17:08:38,228  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: NIFTYREITY.NS"}}}
+2026-05-08 17:08:43,043  [INFO]  data_fetchers — PE for ^CNXREALTY from constituents: 41.0
+2026-05-08 17:08:43,963  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: NIFTYREITY.NS"}}}
+2026-05-08 17:08:47,139  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ENERGIETF.NS"}}}
+2026-05-08 17:08:51,645  [INFO]  data_fetchers — PE for ^CNXENERGY from constituents: 20.0
+2026-05-08 17:08:52,650  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ENERGIETF.NS"}}}
+2026-05-08 17:09:00,247  [INFO]  data_fetchers — PE for ^CNXINFRA from constituents: 41.3
+2026-05-08 17:09:07,517  [INFO]  data_fetchers — PE for ^CNXPSUBANK from constituents: 9.5
+2026-05-08 17:09:16,288  [INFO]  data_fetchers — PE for ^CNXCONSUM from constituents: 54.8
+2026-05-08 17:09:20,011  [INFO]  google_genai.models — AFC is enabled with max remote calls: 10.
+2026-05-08 17:09:51,752  [INFO]  httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-05-08 17:09:51,812  [INFO]  pipeline3 — [P3] Complete — 11 sector signals for IN.
+2026-05-08 17:09:51,812  [INFO]  IIS — [MAIN] Running P1 for ITC.NS...
+2026-05-08 17:09:51,813  [INFO]  pipeline1 — [P1] Starting — ITC.NS (IN), run_id=RUN-20260508-113951-E87C92DE
+2026-05-08 17:09:51,815  [INFO]  pipeline1 — [P1.2] Data ingestion — ITC.NS
+2026-05-08 17:09:55,049  [INFO]  pipeline1 — [P1.3] Macro regime overlay — ITC.NS
+2026-05-08 17:09:55,052  [INFO]  pipeline1 — [P1.4] Cost of capital — ITC.NS
+2026-05-08 17:09:56,708  [INFO]  pipeline1 — [P1.5] Quality metrics — ITC.NS
+2026-05-08 17:09:56,709  [INFO]  pipeline1 — [P1.6] Valuation — ITC.NS
+2026-05-08 17:09:56,714  [INFO]  pipeline1 — [P1.7] Sentiment analysis — ITC.NS
+2026-05-08 17:09:59,792  [INFO]  google_genai.models — AFC is enabled with max remote calls: 10.
+2026-05-08 17:10:06,294  [INFO]  httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-05-08 17:10:06,295  [WARNING]  models — AI JSON call failed (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}), retrying with stricter prompt.
+2026-05-08 17:10:06,295  [INFO]  google_genai.models — AFC is enabled with max remote calls: 10.
+2026-05-08 17:10:09,485  [INFO]  httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-05-08 17:10:09,487  [INFO]  pipeline1 — [P1.8] Technical analysis — ITC.NS
+2026-05-08 17:10:09,499  [INFO]  pipeline1 — [P1.9] Decision gate — ITC.NS
+2026-05-08 17:10:09,503  [INFO]  pipeline1 — [P1.10] AI investment thesis — ITC.NS
+2026-05-08 17:10:09,503  [INFO]  google_genai.models — AFC is enabled with max remote calls: 10.
+2026-05-08 17:10:23,393  [INFO]  httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-05-08 17:10:23,401  [INFO]  pipeline1 — [P1] Complete — ITC.NS | Signal: REJECT
+2026-05-08 17:34:47,690  [INFO]  IIS — ═══ RUN STOCK: TCS.NS ═══
+2026-05-08 17:34:47,691  [INFO]  IIS — [P0] Initialising database...
+2026-05-08 17:34:47,694  [INFO]  database — Database initialised at iis_memory.db
+2026-05-08 17:34:47,695  [INFO]  IIS — [P0] Database ready.
+2026-05-08 17:34:48,808  [INFO]  IIS — [MAIN] Running P3 for market=IN...
+2026-05-08 17:34:48,808  [INFO]  pipeline3 — [P3] Starting sector rotation pipeline — market=IN
+2026-05-08 17:34:48,811  [INFO]  pipeline3 — [P3.1] HMM cycle fit — market=IN
+2026-05-08 17:34:49,188  [WARNING]  data_fetchers — RBI DBIE fetch failed for FBIL_OVERNIGHT_MIBOR: HTTPSConnectionPool(host='api.rbi.org.in', port=443): Max retries exceeded with url: /api/v1/SeriesData?seriesId=FBIL_OVERNIGHT_MIBOR (Caused by NameResolutionError("HTTPSConnection(host='api.rbi.org.in', port=443): Failed to resolve 'api.rbi.org.in' ([Errno 11001] getaddrinfo failed)")). Using hardcoded fallback.
+2026-05-08 17:34:51,788  [INFO]  pipeline3 — [P3] Sector signals fresh — skipping pytrends.
+2026-05-08 17:34:58,254  [INFO]  data_fetchers — PE for ^CNXIT from constituents: 17.8
+2026-05-08 17:35:05,626  [INFO]  data_fetchers — PE for ^NSEBANK from constituents: 15.7
+2026-05-08 17:35:11,770  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TATAMOTORS.NS"}}}
+2026-05-08 17:35:13,963  [INFO]  data_fetchers — PE for ^CNXAUTO from constituents: 28.0
+2026-05-08 17:35:16,161  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TATAMOTORS.NS"}}}
+2026-05-08 17:35:22,010  [INFO]  data_fetchers — PE for ^CNXPHARMA from constituents: 45.1
+2026-05-08 17:35:29,774  [INFO]  data_fetchers — PE for ^CNXFMCG from constituents: 48.1
+2026-05-08 17:35:37,268  [INFO]  data_fetchers — PE for ^CNXMETAL from constituents: 23.7
+2026-05-08 17:35:40,545  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: NIFTYREITY.NS"}}}
+2026-05-08 17:35:44,947  [INFO]  data_fetchers — PE for ^CNXREALTY from constituents: 41.0
+2026-05-08 17:35:45,664  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: NIFTYREITY.NS"}}}
+2026-05-08 17:35:48,839  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ENERGIETF.NS"}}}
+2026-05-08 17:35:53,652  [INFO]  data_fetchers — PE for ^CNXENERGY from constituents: 20.0
+2026-05-08 17:35:54,470  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ENERGIETF.NS"}}}
+2026-05-08 17:36:01,844  [INFO]  data_fetchers — PE for ^CNXINFRA from constituents: 41.3
+2026-05-08 17:36:09,012  [INFO]  data_fetchers — PE for ^CNXPSUBANK from constituents: 9.5
+2026-05-08 17:36:15,451  [INFO]  data_fetchers — PE for ^CNXCONSUM from constituents: 54.8
+2026-05-08 17:36:17,980  [INFO]  google_genai.models — AFC is enabled with max remote calls: 10.
+2026-05-08 17:36:32,667  [INFO]  httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-05-08 17:36:32,727  [INFO]  pipeline3 — [P3] Complete — 11 sector signals for IN.
+2026-05-08 17:36:32,727  [INFO]  IIS — [MAIN] Running P1 for TCS.NS...
+2026-05-08 17:36:32,728  [INFO]  pipeline1 — [P1] Starting — TCS.NS (IN), run_id=RUN-20260508-120632-A4E8F5A4
+2026-05-08 17:36:32,731  [INFO]  pipeline1 — [P1.2] Data ingestion — TCS.NS
+2026-05-08 17:36:35,346  [INFO]  pipeline1 — [P1.3] Macro regime overlay — TCS.NS
+2026-05-08 17:36:35,349  [INFO]  pipeline1 — [P1.4] Cost of capital — TCS.NS
+2026-05-08 17:36:36,587  [INFO]  pipeline1 — [P1.5] Quality metrics — TCS.NS
+2026-05-08 17:36:36,588  [INFO]  pipeline1 — [P1.6] Valuation — TCS.NS
+2026-05-08 17:36:36,593  [INFO]  pipeline1 — [P1.7] Sentiment analysis — TCS.NS
+2026-05-08 17:36:38,327  [INFO]  google_genai.models — AFC is enabled with max remote calls: 10.
+2026-05-08 17:37:00,715  [INFO]  httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-05-08 17:37:00,716  [INFO]  pipeline1 — [P1.8] Technical analysis — TCS.NS
+2026-05-08 17:37:00,731  [INFO]  pipeline1 — [P1.9] Decision gate — TCS.NS
+2026-05-08 17:37:00,734  [INFO]  pipeline1 — [P1.10] AI investment thesis — TCS.NS
+2026-05-08 17:37:00,734  [INFO]  google_genai.models — AFC is enabled with max remote calls: 10.
+2026-05-08 17:37:07,584  [INFO]  httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-05-08 17:37:07,592  [INFO]  pipeline1 — [P1] Complete — TCS.NS | Signal: REJECT
+2026-05-08 17:37:41,717  [INFO]  IIS — ═══ RUN STOCK: TCS.NS ═══
+2026-05-08 17:37:41,718  [INFO]  IIS — [P0] Initialising database...
+2026-05-08 17:37:41,721  [INFO]  database — Database initialised at iis_memory.db
+2026-05-08 17:37:41,722  [INFO]  IIS — [P0] Database ready.
+2026-05-08 17:37:41,739  [INFO]  IIS — [MAIN] Running P3 for market=IN...
+2026-05-08 17:37:41,739  [INFO]  pipeline3 — [P3] Starting sector rotation pipeline — market=IN
+2026-05-08 17:37:41,743  [INFO]  pipeline3 — [P3.1] HMM cycle fit — market=IN
+2026-05-08 17:37:41,906  [WARNING]  data_fetchers — RBI DBIE fetch failed for FBIL_OVERNIGHT_MIBOR: HTTPSConnectionPool(host='api.rbi.org.in', port=443): Max retries exceeded with url: /api/v1/SeriesData?seriesId=FBIL_OVERNIGHT_MIBOR (Caused by NameResolutionError("HTTPSConnection(host='api.rbi.org.in', port=443): Failed to resolve 'api.rbi.org.in' ([Errno 11001] getaddrinfo failed)")). Using hardcoded fallback.
+2026-05-08 17:37:42,413  [INFO]  pipeline3 — [P3] Sector signals fresh — skipping pytrends.
+2026-05-08 17:37:49,055  [INFO]  data_fetchers — PE for ^CNXIT from constituents: 17.8
+2026-05-08 17:37:55,097  [INFO]  data_fetchers — PE for ^NSEBANK from constituents: 15.7
+2026-05-08 17:38:00,525  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TATAMOTORS.NS"}}}
+2026-05-08 17:38:02,165  [INFO]  data_fetchers — PE for ^CNXAUTO from constituents: 28.0
+2026-05-08 17:38:04,621  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TATAMOTORS.NS"}}}
+2026-05-08 17:38:09,024  [INFO]  data_fetchers — PE for ^CNXPHARMA from constituents: 45.1
+2026-05-08 17:38:14,860  [INFO]  data_fetchers — PE for ^CNXFMCG from constituents: 48.1
+2026-05-08 17:38:20,492  [INFO]  data_fetchers — PE for ^CNXMETAL from constituents: 23.7
+2026-05-08 17:38:24,485  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: NIFTYREITY.NS"}}}
+2026-05-08 17:38:27,640  [INFO]  data_fetchers — PE for ^CNXREALTY from constituents: 41.0
+2026-05-08 17:38:28,889  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: NIFTYREITY.NS"}}}
+2026-05-08 17:38:32,166  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ENERGIETF.NS"}}}
+2026-05-08 17:38:35,118  [INFO]  data_fetchers — PE for ^CNXENERGY from constituents: 20.0
+2026-05-08 17:38:36,788  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ENERGIETF.NS"}}}
+2026-05-08 17:38:42,611  [INFO]  data_fetchers — PE for ^CNXINFRA from constituents: 41.3
+2026-05-08 17:38:48,447  [INFO]  data_fetchers — PE for ^CNXPSUBANK from constituents: 9.5
+2026-05-08 17:40:56,430  [INFO]  IIS — ═══ RUN STOCK: TCS.NS ═══
+2026-05-08 17:40:56,430  [INFO]  IIS — [P0] Initialising database...
+2026-05-08 17:40:56,434  [INFO]  database — Database initialised at iis_memory.db
+2026-05-08 17:40:56,435  [INFO]  IIS — [P0] Database ready.
+2026-05-08 17:40:57,498  [INFO]  IIS — [MAIN] Running P3 for market=IN...
+2026-05-08 17:40:57,499  [INFO]  pipeline3 — [P3] Starting sector rotation pipeline — market=IN
+2026-05-08 17:40:57,501  [INFO]  pipeline3 — [P3.1] HMM cycle fit — market=IN
+2026-05-08 17:40:57,777  [WARNING]  data_fetchers — RBI DBIE fetch failed for FBIL_OVERNIGHT_MIBOR: HTTPSConnectionPool(host='api.rbi.org.in', port=443): Max retries exceeded with url: /api/v1/SeriesData?seriesId=FBIL_OVERNIGHT_MIBOR (Caused by NameResolutionError("HTTPSConnection(host='api.rbi.org.in', port=443): Failed to resolve 'api.rbi.org.in' ([Errno 11001] getaddrinfo failed)")). Using hardcoded fallback.
+2026-05-08 17:40:59,782  [INFO]  pipeline3 — [P3] Sector signals fresh — skipping pytrends.
+2026-05-08 17:41:07,300  [INFO]  data_fetchers — PE for ^CNXIT from constituents: 17.8
+2026-05-08 17:41:17,233  [INFO]  data_fetchers — PE for ^NSEBANK from constituents: 15.7
+2026-05-08 17:41:25,834  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TATAMOTORS.NS"}}}
+2026-05-08 17:41:28,498  [INFO]  data_fetchers — PE for ^CNXAUTO from constituents: 28.0
+2026-05-08 17:41:31,672  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TATAMOTORS.NS"}}}
+2026-05-08 17:41:39,492  [INFO]  data_fetchers — PE for ^CNXPHARMA from constituents: 45.1
+2026-05-08 17:41:49,694  [INFO]  data_fetchers — PE for ^CNXFMCG from constituents: 48.1
+2026-05-08 17:42:00,055  [INFO]  data_fetchers — PE for ^CNXMETAL from constituents: 23.7
+2026-05-08 17:42:05,564  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: NIFTYREITY.NS"}}}
+2026-05-08 17:42:11,302  [INFO]  data_fetchers — PE for ^CNXREALTY from constituents: 41.0
+2026-05-08 17:42:12,399  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: NIFTYREITY.NS"}}}
+2026-05-08 17:42:17,548  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ENERGIETF.NS"}}}
+2026-05-08 17:42:23,283  [INFO]  data_fetchers — PE for ^CNXENERGY from constituents: 20.0
+2026-05-08 17:42:24,374  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ENERGIETF.NS"}}}
+2026-05-08 17:42:33,726  [INFO]  data_fetchers — PE for ^CNXINFRA from constituents: 41.3
+2026-05-08 17:42:43,863  [INFO]  data_fetchers — PE for ^CNXPSUBANK from constituents: 9.5
+2026-05-08 17:42:53,079  [INFO]  data_fetchers — PE for ^CNXCONSUM from constituents: 54.8
+2026-05-08 17:42:57,176  [INFO]  google_genai.models — AFC is enabled with max remote calls: 10.
+2026-05-08 17:43:07,005  [INFO]  httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-05-08 17:43:07,067  [INFO]  pipeline3 — [P3] Complete — 11 sector signals for IN.
+2026-05-08 17:43:07,067  [INFO]  IIS — [MAIN] Running P1 for TCS.NS...
+2026-05-08 17:43:07,067  [INFO]  pipeline1 — [P1] Starting — TCS.NS (IN), run_id=RUN-20260508-121307-C7E8DDF6
+2026-05-08 17:43:07,071  [INFO]  pipeline1 — [P1] LITE MODE — TCS.NS analysed 0 days ago.
+2026-05-08 17:48:34,165  [INFO]  IIS — ═══ RUN STOCK: TCS.NS ═══
+2026-05-08 17:48:34,166  [INFO]  IIS — [P0] Initialising database...
+2026-05-08 17:48:34,170  [INFO]  database — Database initialised at iis_memory.db
+2026-05-08 17:48:34,171  [INFO]  IIS — [P0] Database ready.
+2026-05-08 17:48:35,219  [INFO]  IIS — [MAIN] Running P3 for market=IN...
+2026-05-08 17:48:35,219  [INFO]  pipeline3 — [P3] Starting sector rotation pipeline — market=IN
+2026-05-08 17:48:35,222  [INFO]  pipeline3 — [P3.1] HMM cycle fit — market=IN
+2026-05-08 17:48:36,556  [WARNING]  data_fetchers — RBI DBIE fetch failed for FBIL_OVERNIGHT_MIBOR: HTTPSConnectionPool(host='api.rbi.org.in', port=443): Max retries exceeded with url: /api/v1/SeriesData?seriesId=FBIL_OVERNIGHT_MIBOR (Caused by NameResolutionError("HTTPSConnection(host='api.rbi.org.in', port=443): Failed to resolve 'api.rbi.org.in' ([Errno 11001] getaddrinfo failed)")). Using hardcoded fallback.
+2026-05-08 17:48:39,060  [INFO]  pipeline3 — [P3] Sector signals fresh — skipping pytrends.
+2026-05-08 17:48:41,646  [INFO]  data_fetchers — PE for ^CNXIT from constituents: 17.8
+2026-05-08 17:48:45,330  [INFO]  data_fetchers — PE for ^NSEBANK from constituents: 15.7
+2026-05-08 17:48:48,290  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TATAMOTORS.NS"}}}
+2026-05-08 17:48:49,325  [INFO]  data_fetchers — PE for ^CNXAUTO from constituents: 28.0
+2026-05-08 17:48:50,592  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: TATAMOTORS.NS"}}}
+2026-05-08 17:48:56,062  [INFO]  data_fetchers — PE for ^CNXPHARMA from constituents: 45.1
+2026-05-08 17:48:59,568  [INFO]  data_fetchers — PE for ^CNXFMCG from constituents: 48.1
+2026-05-08 17:49:04,072  [INFO]  data_fetchers — PE for ^CNXMETAL from constituents: 23.7
+2026-05-08 17:49:06,332  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: NIFTYREITY.NS"}}}
+2026-05-08 17:49:08,679  [INFO]  data_fetchers — PE for ^CNXREALTY from constituents: 41.0
+2026-05-08 17:49:09,499  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: NIFTYREITY.NS"}}}
+2026-05-08 17:49:11,649  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ENERGIETF.NS"}}}
+2026-05-08 17:49:14,106  [INFO]  data_fetchers — PE for ^CNXENERGY from constituents: 20.0
+2026-05-08 17:49:14,823  [ERROR]  yfinance — HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: ENERGIETF.NS"}}}
+2026-05-08 17:49:18,714  [INFO]  data_fetchers — PE for ^CNXINFRA from constituents: 41.3
+2026-05-08 17:49:22,708  [INFO]  data_fetchers — PE for ^CNXPSUBANK from constituents: 9.5
+2026-05-08 17:49:26,624  [INFO]  data_fetchers — PE for ^CNXCONSUM from constituents: 54.8
+2026-05-08 17:49:28,546  [INFO]  google_genai.models — AFC is enabled with max remote calls: 10.
+2026-05-08 17:49:41,959  [INFO]  httpx — HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-05-08 17:49:42,020  [INFO]  pipeline3 — [P3] Complete — 11 sector signals for IN.
+2026-05-08 17:49:42,020  [INFO]  IIS — [MAIN] Running P1 for TCS.NS...
+2026-05-08 17:49:42,021  [INFO]  pipeline1 — [P1] Starting — TCS.NS (IN), run_id=RUN-20260508-121942-659B7612
+2026-05-08 17:49:42,024  [INFO]  pipeline1 — [P1] LITE MODE — TCS.NS analysed 0 days ago.

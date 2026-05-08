@@ -1,0 +1,8 @@
+{
+    "max_beta":          1.3,
+    "max_cvar_99":       0.025,
+    "max_drawdown":     -0.20,
+    "sector_cap":        0.35,
+    "max_var_99":        0.03,
+    "max_portfolio_vol": 0.20
+}
